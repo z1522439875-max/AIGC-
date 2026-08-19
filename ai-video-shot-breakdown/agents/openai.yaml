@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI原片逐镜拆解"
+  short_description: "将完整原片制作成同步滚动的镜头语言与提示词拆解教学视频"
+  default_prompt: "使用 $ai-video-shot-breakdown 将这条本地MP4完整播放并制作成同步滚动的逐镜拆解视频。"
